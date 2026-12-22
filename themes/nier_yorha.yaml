@@ -1,0 +1,958 @@
+# Nier: YoRHa Edition theme for Home Assistant 2026.11 + card-mod 4.2.1.
+# Canon: NieR Automata menu UI. Flat sand palette, 1px grid background,
+# no scanlines, no vignettes, no uppercase, radius 0, no card borders or
+# shadows. Red is reserved for errors. Fonts are registered and tagged by
+# /local/fonts-ha.js (Manrope, Benguiat YT, Angelic Agrippa).
+# Cheap rendering only: no backdrop-filter, no blur filters, no shadows.
+
+"Nier: YoRHa Edition":
+  card-mod-theme: "Nier: YoRHa Edition"
+
+  # Typography: Manrope base, buttons and navigation 18px/500.
+  # Fallback pairs are unified: "Manrope", sans-serif / "Benguiat YT", serif.
+  primary-font-family: "Manrope, sans-serif"
+  ha-font-family-body: "Manrope, sans-serif"
+  ha-font-family-code: "Manrope, sans-serif"
+  ha-font-family-heading: "Manrope, sans-serif"
+  ha-card-header-font-family: "Manrope, sans-serif"
+  mdc-typography-font-family: "Manrope, sans-serif"
+  ha-font-weight-normal: "500"
+  ha-font-weight-medium: "500"
+  ha-font-weight-bold: "700"
+  ha-font-weight-heading: "700"
+  ha-font-size-l: "18px"
+
+  # Card chrome: flat, sharp corners, no border, no shadow.
+  ha-card-border-radius: "0px"
+  ha-card-border-width: "0px"
+  ha-card-box-shadow: "none"
+  ha-dialog-border-radius: "0px"
+  ha-badge-border-radius: "0px"
+
+  modes:
+    light:
+      # Surfaces
+      primary-background-color: "#d1cdb7"
+      secondary-background-color: "#dad4bb"
+      clear-background-color: "#d1cdb7"
+      lovelace-background: "#d1cdb7"
+      card-background-color: "#dad4bb"
+      ha-card-background: "#dad4bb"
+      # Text: content dark stone, headings and secondary mid stone.
+      # text-primary-color is text ON primary fills: sand on dark button.
+      primary-text-color: "#3F3D36"
+      secondary-text-color: "#57544a"
+      text-primary-color: "#d1cdb7"
+      text-color-active: "#d1cdb7"
+      disabled-text-color: "#888475"
+      # Chrome and accents
+      primary-color: "#57544a"
+      accent-color: "#57544a"
+      dark-primary-color: "#4e4b42"
+      light-primary-color: "#b4af9a"
+      divider-color: "#b4af9a"
+      error-color: "#cd664d"
+      rgb-error-color: "205,102,77"
+      success-color: "#57544a"
+      warning-color: "#4e4b42"
+      info-color: "#57544a"
+      # Header: light panel header with dark text
+      app-header-background-color: "#b4af9a"
+      app-header-text-color: "#57544a"
+      app-header-edit-background-color: "#b4af9a"
+      app-header-edit-text-color: "#57544a"
+      app-header-selection-bar-color: "#57544a"
+      ha-tab-active-text-color: "#4e4b42"
+      # Sidebar. Native selected fill is dark here; card-mod below paints
+      # item background and content color together in every state.
+      sidebar-background-color: "#d1cdb7"
+      sidebar-icon-color: "#57544a"
+      sidebar-text-color: "#57544a"
+      sidebar-selected-icon-color: "#b4af9a"
+      sidebar-selected-text-color: "#b4af9a"
+      ha-list-item-selected-background: "#57544a"
+      # States (v18): off = body text stone, on = darker heading stone.
+      # v15 probe fact kept: tile icons do NOT fall back to
+      # state-icon-color (native fallback paints gray #9e9e9e), so the
+      # visible dashboard domains carry explicit inactive values that
+      # mirror state-icon-color of the mode (round-4 card p.3).
+      state-icon-color: "#57544a"
+      state-icon-active-color: "#3F3D36"
+      state-icon-unavailable-color: "#888475"
+      state-light-active-color: "#3F3D36"
+      state-light-inactive-color: "#57544a"
+      state-switch-active-color: "#3F3D36"
+      state-switch-inactive-color: "#57544a"
+      state-cover-active-color: "#3F3D36"
+      state-climate-active-color: "#3F3D36"
+      state-fan-active-color: "#3F3D36"
+      state-humidifier-active-color: "#3F3D36"
+      state-water_heater-active-color: "#3F3D36"
+      state-media_player-active-color: "#3F3D36"
+      state-media_player-paused-color: "#3F3D36"
+      state-vacuum-active-color: "#3F3D36"
+      state-binary_sensor-active-color: "#3F3D36"
+      state-sensor-active-color: "#3F3D36"
+      state-update-active-color: "#3F3D36"
+      state-person-active-color: "#3F3D36"
+      state-sun-active-color: "#3F3D36"
+      state-battery-active-color: "#3F3D36"
+      state-input_boolean-active-color: "#3F3D36"
+      state-script-active-color: "#3F3D36"
+      state-automation-active-color: "#3F3D36"
+      state-scene-active-color: "#3F3D36"
+      paper-item-icon-color: "#57544a"
+      paper-item-icon-active-color: "#3F3D36"
+      # Controls
+      control-switch-on-color: "#57544a"
+      switch-checked-color: "#57544a"
+      switch-unchecked-color: "#b4af9a"
+      switch-unchecked-track-color: "#ccc8b1"
+      slider-color: "#57544a"
+      slider-bar-color: "#b4af9a"
+      slider-secondary-color: "#b4af9a"
+      paper-slider-active-color: "#57544a"
+      paper-slider-container-color: "#b4af9a"
+      # Inputs, chips, tables
+      input-fill-color: "#dad4bb"
+      input-idle-line-color: "#b4af9a"
+      input-hover-line-color: "#57544a"
+      input-ink-color: "#3F3D36"
+      input-label-ink-color: "#57544a"
+      ha-color-form-background: "#dad4bb"
+      card-item-background: "#ccc8b1"
+      label-badge-background-color: "#57544a"
+      label-badge-text-color: "#d1cdb7"
+      label-badge-red: "#cd664d"
+      table-row-background-color: "#dad4bb"
+      table-row-alternative-background-color: "#d1cdb7"
+      code-background-color: "#ccc8b1"
+      # Material surfaces
+      mdc-theme-surface: "#dad4bb"
+      mdc-theme-primary: "#57544a"
+      mdc-theme-on-primary: "#d1cdb7"
+      mdc-theme-secondary: "#57544a"
+      # Dialogs
+      ha-dialog-surface-background: "#dad4bb"
+      paper-dialog-background-color: "#dad4bb"
+      backdrop-background-color: "rgba(78,75,66,0.4)"
+      mdc-dialog-scrim-color: "rgba(78,75,66,0.4)"
+      # Scrollbar: dark bar on sand
+      scrollbar-thumb-color: "#4e4b42"
+      # Canon buttons (ha-button): consumed by yorha-inject.js BUTTON_CSS.
+      # NOTE: HA prefixes theme keys with "--" itself, so keys here carry
+      # no leading dashes (--yorha-btn-a would become ----yorha-btn-a).
+      # Light rest state is transparent on purpose: the filled plate drew
+      # too much attention; hover still fills with b (#57544a).
+      yorha-btn-a: "transparent"
+      yorha-btn-b: "#57544a"
+      yorha-btn-text: "#57544a"
+      yorha-btn-text-hover: "#b4af9a"
+      yorha-btn-bar: "#57544a"
+      # Background wrappers: page-grid fill for non-lovelace surfaces.
+      yorha-bg: "#d1cdb7"
+      yorha-grid: "#ccc8b1"
+      # Labeled standalone buttons keep a beige plate at rest (light).
+      yorha-btn-fill-a: "#b4af9a"
+      # Flat header panel (consumed by yorha-inject.js HEADER_CSS):
+      # light beige plate, dark stone text. Same in both
+      # modes - the canon menu chrome is mode-invariant.
+      yorha-header-bg: "#b4af9a"
+      yorha-header-text: "#57544a"
+      yorha-header-line: "#57544a"
+      # Canon tooltip plates (consumed by yorha-inject.js TOOLTIP_CSS):
+      # light mode = dark plate, light text.
+      yorha-tooltip-bg: "#57544a"
+      yorha-tooltip-text: "#d1cdb7"
+      # v25: settings navigation (ha-config-navigation-list) hover tint
+      # + monochrome icon color (consumed by NAV_ITEM_CSS/NAV_LIST_CSS).
+      yorha-tint: "rgba(87, 84, 74, 0.12)"
+      yorha-nav-icon: "#57544a"
+      # v32 B: selected item plate in picker/select menus (consumed by
+      # yorha-inject.js BUTTON_CSS): dark stone tint on the beige card.
+      yorha-sel-bg: "rgba(87, 84, 74, 0.25)"
+      # v32 C: toast action button hover tint (consumed by TOAST_CSS):
+      # light sand 15% on the dark toast plate.
+      yorha-toast-btn-tint: "rgba(209, 205, 183, 0.15)"
+      # v31: input field canon (consumed by yorha-inject.js INPUT_CSS):
+      # beige fill, stone idle line, dark focus line, body text ink.
+      yorha-field-bg: "#dad4bb"
+      yorha-field-line: "#b4af9a"
+      yorha-field-line-focus: "#57544a"
+      yorha-field-text: "#3F3D36"
+      # v36/v47: field hover/focus fill (consumed by INPUT_CSS,
+      # PICKER_CSS and LIST_CSS v46): the quiet menu-item tint (same
+      # values as yorha-tint - "like the menu items", user request;
+      # was white overlay rgba(255,255,255,0.30) before v47).
+      yorha-field-hover: "rgba(87, 84, 74, 0.12)"
+      # v64: selection text color in inputs (consumed by INPUT_CSS
+      # ::selection): light sand on the dark selection plate.
+      yorha-sel-text: "#d1cdb7"
+      # v66: ha-switch paints (consumed by yorha-inject.js SWITCH_CSS).
+      yorha-sw-on-track: "#57544a"
+      yorha-sw-on-thumb: "#d1cdb7"
+      yorha-sw-off-track: "#ccc8b1"
+      yorha-sw-off-thumb: "#b4af9a"
+      # v76: radio paints (consumed by RADIO_CSS).
+      yorha-radio-on: "#57544a"
+      yorha-radio-dot: "#d1cdb7"
+      yorha-radio-off: "#b4af9a"
+
+      card-mod-view-yaml: |
+        :host {
+          /* HA 2026.11 leaves hui-root display:inline: the background
+             COLOR paints but the background IMAGE (the grid) does not.
+             Pixel-probe fact: inline = 0% grid pixels, block = 37%. */
+          display: block;
+          scrollbar-width: thin;
+          scrollbar-color: #4e4b42 transparent;
+          background-color: #d1cdb7;
+          background-image:
+            linear-gradient(90deg, #ccc8b1 1px, transparent 1px),
+            linear-gradient(180deg, #ccc8b1 1px, transparent 1px);
+          background-size: 0.3rem 0.3rem;
+        }
+        /* Opaque view-background plate would cover the host grid */
+        hui-view-background { background: transparent !important; }
+        h1 {
+          font-family: "Benguiat YT", serif;
+          font-size: 48px;
+          font-weight: 400;
+          letter-spacing: 8px;
+          text-shadow: 7px 5px #00000030;
+        }
+        /* v21: no shadow on the dashboard title inside the header -
+           its 7px 5px drop fell below the header edge and read as a
+           dark strip under the header (size/color untouched) */
+        div.header h1, .header h1, .header .title {
+          text-shadow: none !important;
+        }
+
+      card-mod-root-yaml: |
+        :host {
+          scrollbar-width: thin;
+          scrollbar-color: #4e4b42 transparent;
+        }
+      card-mod-sidebar-yaml: |
+        :host {
+          background-color: #d1cdb7;
+          background-image:
+            linear-gradient(90deg, #ccc8b1 1px, transparent 1px),
+            linear-gradient(180deg, #ccc8b1 1px, transparent 1px);
+          background-size: 0.3rem 0.3rem;
+        }
+        .title, .title * {
+          font-family: "Benguiat YT", serif;
+          letter-spacing: 2px;
+        }
+        /* Menu items as canon buttons. Every rule paints background AND
+           content color together, so a state either works fully or not
+           at all. Unified selector set across theme and fonts-ha.js. */
+        .ha-menu-item, a.ha-menu-item, ha-menu-item, paper-item, ha-app-menu-item,
+        ha-list-item-button, .menu-item, a.menu-item {
+          position: relative;
+          border-radius: 0px !important;
+          /* v15: native overflow:clip on the item cuts the traveling
+             stripes at the box edge (pixel probe: 0 stripe px outside);
+             visible lets them paint over section-edge neighbors. */
+          overflow: visible !important;
+          color: #57544a;
+          /* Light rest state is transparent (beige plate drew too much
+             attention); selected/hover still fill dark via -100% shift. */
+          background-image: linear-gradient(90deg, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0) 50%, #57544a 50%, #57544a 100%);
+          background-size: 200%;
+          background-position: 0 0;
+          /* host rule wins specificity, force canonical timing */
+          transition: 0.2s linear !important;
+        }
+        /* Room for stripe travel of first and last items lives inside the
+           ha-list-nav scroller and is injected by yorha-inject.js v3. */
+        .ha-menu-item ha-svg-icon, a.ha-menu-item ha-svg-icon, ha-menu-item ha-svg-icon,
+        paper-item ha-svg-icon, ha-app-menu-item ha-svg-icon,
+        ha-list-item-button ha-svg-icon, .menu-item ha-svg-icon, a.menu-item ha-svg-icon {
+          color: inherit;
+          transition: color 0.1s linear;
+        }
+        .ha-menu-item .item-text, a.ha-menu-item .item-text, ha-menu-item .item-text,
+        paper-item .item-text, ha-app-menu-item .item-text,
+        ha-list-item-button .item-text, .menu-item .item-text, a.menu-item .item-text {
+          color: inherit;
+        }
+        /* Sidebar typography (v15): menu item text and the user chip name
+            use ONE computed face: Manrope 500 14px (item size). Probe
+            facts: native .item-text stayed Roboto 400 14px while the old
+            chip-only rule forced Manrope 500, so name and menu did not
+            match. */
+        .ha-menu-item .item-text, a.ha-menu-item .item-text, ha-menu-item .item-text,
+        paper-item .item-text, ha-app-menu-item .item-text,
+        ha-list-item-button .item-text, .menu-item .item-text, a.menu-item .item-text,
+        ha-list-item-button.user, ha-list-item-button.user .item-text {
+          font-family: "Manrope", sans-serif !important;
+          font-weight: 500 !important;
+          font-size: 14px !important;
+        }
+        /* Hover: dark half, light text, raised above neighbors */
+        .ha-menu-item:hover, a.ha-menu-item:hover, ha-menu-item:hover,
+        paper-item:hover, ha-app-menu-item:hover,
+        ha-list-item-button:hover, .menu-item:hover, a.menu-item:hover {
+          background-position: -100% 0;
+          color: #b4af9a;
+          --primary-text-color: #b4af9a;
+          --sidebar-text-color: #b4af9a;
+          --sidebar-icon-color: #b4af9a;
+          /* v15: 3 keeps the stripe pair above unshifted cross-section
+             neighbors (section edges do not shift, see round addendum). */
+          z-index: 3;
+        }
+        /* All items above the hovered one lift as one block */
+        .ha-menu-item:has(~ .ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        a.ha-menu-item:has(~ a.ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        ha-menu-item:has(~ ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        paper-item:has(~ paper-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        ha-app-menu-item:has(~ ha-app-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        ha-list-item-button:has(~ ha-list-item-button:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        .menu-item:has(~ .menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        a.menu-item:has(~ a.menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)) {
+          transform: translateY(-6px);
+        }
+        /* All items below the hovered one sink as one block */
+        .ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ .ha-menu-item,
+        a.ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ a.ha-menu-item,
+        ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ ha-menu-item,
+        paper-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ paper-item,
+        ha-app-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ ha-app-menu-item,
+        ha-list-item-button:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ ha-list-item-button,
+        .menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ .menu-item,
+        a.menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ a.menu-item {
+          transform: translateY(6px);
+        }
+        /* Selected (light): dark fill, light text */
+        .ha-menu-item.active, a.ha-menu-item.active, ha-menu-item.active,
+        paper-item.iron-selected, ha-app-menu-item.active,
+        ha-list-item-button.selected, .menu-item.selected, a.menu-item.selected,
+        ha-list-item-button[class*="selected"],
+        ha-list-item-button.yorha-auto-selected, .ha-menu-item.yorha-auto-selected,
+        a.ha-menu-item.yorha-auto-selected, ha-menu-item.yorha-auto-selected,
+        paper-item.yorha-auto-selected, ha-app-menu-item.yorha-auto-selected,
+        .menu-item.yorha-auto-selected, a.menu-item.yorha-auto-selected {
+          background-position: -100% 0;
+          color: #b4af9a;
+          --primary-text-color: #b4af9a;
+          --sidebar-text-color: #b4af9a;
+          --sidebar-icon-color: #b4af9a;
+          /* v15: match the hover layer. */
+          z-index: 3;
+        }
+        /* Canon stripes: zero height at rest, grow and shift on hover */
+        .ha-menu-item::before, a.ha-menu-item::before, ha-menu-item::before,
+        paper-item::before, ha-app-menu-item::before, ha-list-item-button::before,
+        .menu-item::before, a.menu-item::before,
+        .ha-menu-item::after, a.ha-menu-item::after, ha-menu-item::after,
+        paper-item::after, ha-app-menu-item::after, ha-list-item-button::after,
+        .menu-item::after, a.menu-item::after {
+          content: "";
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+          height: 0px;
+          background-color: #57544a;
+          transform: translate(0px, 0px);
+          transition: 0.2s;
+          pointer-events: none;
+        }
+        .ha-menu-item::after, a.ha-menu-item::after, ha-menu-item::after,
+        paper-item::after, ha-app-menu-item::after,
+        ha-list-item-button::after, .menu-item::after, a.menu-item::after {
+          top: auto;
+          bottom: 0;
+        }
+        .ha-menu-item:hover::before, a.ha-menu-item:hover::before, ha-menu-item:hover::before,
+        paper-item:hover::before, ha-app-menu-item:hover::before,
+        ha-list-item-button:hover::before, .menu-item:hover::before, a.menu-item:hover::before {
+          height: 2px;
+          transform: translate(0px, -5px);
+        }
+        .ha-menu-item:hover::after, a.ha-menu-item:hover::after, ha-menu-item:hover::after,
+        paper-item:hover::after, ha-app-menu-item:hover::after,
+        ha-list-item-button:hover::after, .menu-item:hover::after, a.menu-item:hover::after {
+          height: 2px;
+          transform: translate(0px, 5px);
+        }
+        /* Active item collapses stripes back on hover (canon) */
+        .ha-menu-item.active:hover::before, a.ha-menu-item.active:hover::before,
+        ha-menu-item.active:hover::before, paper-item.iron-selected:hover::before,
+        ha-app-menu-item.active:hover::before,
+        ha-list-item-button.selected:hover::before, .menu-item.selected:hover::before,
+        a.menu-item.selected:hover::before, ha-list-item-button[class*="selected"]:hover::before,
+        ha-list-item-button.yorha-auto-selected:hover::before, .ha-menu-item.yorha-auto-selected:hover::before,
+        a.ha-menu-item.yorha-auto-selected:hover::before, ha-menu-item.yorha-auto-selected:hover::before,
+        paper-item.yorha-auto-selected:hover::before, ha-app-menu-item.yorha-auto-selected:hover::before,
+        .menu-item.yorha-auto-selected:hover::before, a.menu-item.yorha-auto-selected:hover::before,
+        .ha-menu-item.active:hover::after, a.ha-menu-item.active:hover::after,
+        ha-menu-item.active:hover::after, paper-item.iron-selected:hover::after,
+        ha-app-menu-item.active:hover::after,
+        ha-list-item-button.selected:hover::after, .menu-item.selected:hover::after,
+        a.menu-item.selected:hover::after, ha-list-item-button[class*="selected"]:hover::after,
+        ha-list-item-button.yorha-auto-selected:hover::after, .ha-menu-item.yorha-auto-selected:hover::after,
+        a.ha-menu-item.yorha-auto-selected:hover::after, ha-menu-item.yorha-auto-selected:hover::after,
+        paper-item.yorha-auto-selected:hover::after, ha-app-menu-item.yorha-auto-selected:hover::after,
+        .menu-item.yorha-auto-selected:hover::after, a.menu-item.yorha-auto-selected:hover::after {
+          height: 0px;
+          transform: translate(0px, 0px);
+        }
+        /* Footer: version text in Angelic Agrippa + glitch easter egg.
+           Canon glitch shadows: red and blue offset layers. */
+        .footer {
+          position: relative;
+        }
+        .footer .version {
+          font-family: "Angelic Agrippa", "Manrope", sans-serif;
+        }
+        .footer::before, .footer::after {
+          content: "YoRHa";
+          position: absolute;
+          right: 16px;
+          bottom: 12px;
+          font-family: "Angelic Agrippa", "Manrope", sans-serif;
+          font-size: 12px;
+          pointer-events: none;
+        }
+        .footer::before {
+          color: #cd664d;
+          text-shadow: 1px 0 #cd664d;
+          animation: nier-glitch-a 1.5s linear infinite;
+        }
+        .footer::after {
+          color: #4a6d8c;
+          text-shadow: -1px 0 #4a6d8c;
+          animation: nier-glitch-b 1.5s linear infinite;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .footer::before, .footer::after {
+            animation: none;
+          }
+          .ha-menu-item, a.ha-menu-item, ha-menu-item, paper-item, ha-app-menu-item,
+          ha-list-item-button, .menu-item, a.menu-item,
+          .ha-menu-item::before, a.ha-menu-item::before, ha-menu-item::before,
+          paper-item::before, ha-app-menu-item::before,
+          ha-list-item-button::before, .menu-item::before, a.menu-item::before,
+          .ha-menu-item::after, a.ha-menu-item::after, ha-menu-item::after,
+          paper-item::after, ha-app-menu-item::after,
+          ha-list-item-button::after, .menu-item::after, a.menu-item::after {
+            transition: none !important;
+          }
+        }
+        /* Hide footer decor when the sidebar is collapsed or narrow */
+        :host([narrow]) .footer::before, :host([narrow]) .footer::after,
+        :host(:not([expanded])) .footer::before, :host(:not([expanded])) .footer::after {
+          display: none;
+        }
+        @media (max-width: 900px) {
+          .footer::before, .footer::after {
+            display: none;
+          }
+        }
+        @keyframes nier-glitch-a {
+          0%, 100% { transform: translate(0px, 0px) skewX(0deg); }
+          20% { transform: translate(-0.3px, 0.3px) skewX(-0.3deg); }
+          40% { transform: translate(0.3px, -0.3px) skewX(0.3deg); }
+          60% { transform: translate(-0.3px, -0.3px) skewX(0deg); }
+          80% { transform: translate(0.3px, 0.3px) skewX(-0.3deg); }
+        }
+        @keyframes nier-glitch-b {
+          0%, 100% { transform: translate(0px, 0px) skewX(0deg); }
+          20% { transform: translate(0.3px, -0.3px) skewX(0.3deg); }
+          40% { transform: translate(-0.3px, 0.3px) skewX(-0.3deg); }
+          60% { transform: translate(0.3px, 0.3px) skewX(0deg); }
+          80% { transform: translate(-0.3px, -0.3px) skewX(0.3deg); }
+        }
+
+      card-mod-more-info-yaml: |
+        ha-dialog {
+          --ha-dialog-border-radius: 0px;
+          --ha-dialog-surface-background: #dad4bb;
+        }
+        ha-dialog .title {
+          font-family: "Benguiat YT", serif;
+          color: #57544a;
+        }
+
+      card-mod-card: |
+        ha-card {
+          border: none;
+          border-radius: 0px;
+          box-shadow: none;
+          font-size: 1.2rem;
+        }
+        ha-card .card-header {
+          font-family: "Manrope", sans-serif;
+          font-weight: 700;
+          color: #57544a;
+          letter-spacing: 1px;
+        }
+
+    dark:
+      # Surfaces
+      primary-background-color: "#4e4b42"
+      secondary-background-color: "#57544a"
+      clear-background-color: "#4e4b42"
+      lovelace-background: "#4e4b42"
+      card-background-color: "#57544a"
+      ha-card-background: "#57544a"
+      # Text: light sand on dark stone
+      primary-text-color: "#d1cdb7"
+      secondary-text-color: "#d1cdb7"
+      text-primary-color: "#57544a"
+      text-color-active: "#57544a"
+      disabled-text-color: "#a09d8b"
+      # Chrome and accents
+      primary-color: "#b4af9a"
+      accent-color: "#b4af9a"
+      dark-primary-color: "#b4af9a"
+      light-primary-color: "#d1cdb7"
+      divider-color: "#b4af9a"
+      error-color: "#cd664d"
+      rgb-error-color: "205,102,77"
+      success-color: "#dad4bb"
+      warning-color: "#d1cdb7"
+      info-color: "#b4af9a"
+      # Header: DARK-MODE CONTRAST FIX (v69): the canon header chrome
+      # was mode-invariant (light beige in dark too) - light tabs on a
+      # light plate. Dark headers go stone with sand text; the top app
+      # bar reads the NATIVE app-header-* tokens - repointed too.
+      app-header-background-color: "#57544a"
+      app-header-text-color: "#d1cdb7"
+      app-header-edit-background-color: "#57544a"
+      app-header-edit-text-color: "#d1cdb7"
+      app-header-selection-bar-color: "#b4af9a"
+      ha-tab-active-text-color: "#d1cdb7"
+      # Sidebar. Native selected fill is light here; sidebar icon/text
+      # stay light as a fallback so plain items never go dark-on-dark.
+      sidebar-background-color: "#4e4b42"
+      sidebar-icon-color: "#d1cdb7"
+      sidebar-text-color: "#d1cdb7"
+      sidebar-selected-icon-color: "#57544a"
+      sidebar-selected-text-color: "#57544a"
+      ha-list-item-selected-background: "#b4af9a"
+      # States (v18): inactive = light sand, active = beige stone - the
+      # mirror of light mode. v15 probe fact kept: tile icons do NOT
+      # fall back to state-icon-color (native fallback is gray #9e9e9e),
+      # so light/switch inactive mirror state-icon-color of the mode.
+      state-icon-color: "#d1cdb7"
+      state-icon-active-color: "#b4af9a"
+      state-icon-unavailable-color: "#a09d8b"
+      state-light-active-color: "#b4af9a"
+      state-light-inactive-color: "#d1cdb7"
+      state-switch-active-color: "#b4af9a"
+      state-switch-inactive-color: "#d1cdb7"
+      state-cover-active-color: "#b4af9a"
+      state-climate-active-color: "#b4af9a"
+      state-fan-active-color: "#b4af9a"
+      state-humidifier-active-color: "#b4af9a"
+      state-water_heater-active-color: "#b4af9a"
+      state-media_player-active-color: "#b4af9a"
+      state-media_player-paused-color: "#b4af9a"
+      state-vacuum-active-color: "#b4af9a"
+      state-binary_sensor-active-color: "#b4af9a"
+      state-sensor-active-color: "#b4af9a"
+      state-update-active-color: "#b4af9a"
+      state-person-active-color: "#b4af9a"
+      state-sun-active-color: "#b4af9a"
+      state-battery-active-color: "#b4af9a"
+      state-input_boolean-active-color: "#b4af9a"
+      state-script-active-color: "#b4af9a"
+      state-automation-active-color: "#b4af9a"
+      state-scene-active-color: "#b4af9a"
+      paper-item-icon-color: "#d1cdb7"
+      paper-item-icon-active-color: "#b4af9a"
+      # Controls
+      control-switch-on-color: "#dad4bb"
+      switch-checked-color: "#dad4bb"
+      switch-unchecked-color: "#b4af9a"
+      switch-unchecked-track-color: "#4e4b42"
+      slider-color: "#dad4bb"
+      slider-bar-color: "#b4af9a"
+      slider-secondary-color: "#b4af9a"
+      paper-slider-active-color: "#dad4bb"
+      paper-slider-container-color: "#b4af9a"
+      # Inputs, chips, tables
+      input-fill-color: "#57544a"
+      input-idle-line-color: "#b4af9a"
+      input-hover-line-color: "#dad4bb"
+      input-ink-color: "#d1cdb7"
+      input-label-ink-color: "#b4af9a"
+      ha-color-form-background: "#57544a"
+      card-item-background: "#57544a"
+      label-badge-background-color: "#b4af9a"
+      label-badge-text-color: "#57544a"
+      label-badge-red: "#cd664d"
+      table-row-background-color: "#57544a"
+      table-row-alternative-background-color: "#4e4b42"
+      code-background-color: "#57544a"
+      # Material surfaces
+      mdc-theme-surface: "#57544a"
+      mdc-theme-primary: "#b4af9a"
+      mdc-theme-on-primary: "#57544a"
+      mdc-theme-secondary: "#b4af9a"
+      # Dialogs
+      ha-dialog-surface-background: "#57544a"
+      paper-dialog-background-color: "#57544a"
+      backdrop-background-color: "rgba(78,75,66,0.6)"
+      mdc-dialog-scrim-color: "rgba(78,75,66,0.6)"
+      # Scrollbar: light bar on dark grid
+      scrollbar-thumb-color: "#b4af9a"
+      # Canon buttons (ha-button): consumed by yorha-inject.js BUTTON_CSS.
+      # NOTE: HA prefixes theme keys with "--" itself, so keys here carry
+      # no leading dashes (--yorha-btn-a would become ----yorha-btn-a).
+      yorha-btn-a: "transparent"
+      yorha-btn-b: "#b4af9a"
+      yorha-btn-text: "#d1cdb7"
+      yorha-btn-text-hover: "#57544a"
+      yorha-btn-bar: "#d1cdb7"
+      # Background wrappers: page-grid fill for non-lovelace surfaces.
+      yorha-bg: "#4e4b42"
+      yorha-grid: "#57544a"
+      # Labeled standalone buttons keep a dark plate at rest (dark):
+      # mirror of light, otherwise the hover swap would lose contrast.
+      yorha-btn-fill-a: "#b4af9a"
+      yorha-btn-fill-b: "#d1cdb7"
+      yorha-btn-fill-text: "#57544a"
+      yorha-btn-fill-text-hover: "#57544a"
+      # Flat header panel (consumed by yorha-inject.js HEADER_CSS):
+      # v69 dark-mode contrast: stone plate + sand text (was beige in
+      # both modes - light-on-light tabs in dark).
+      yorha-header-bg: "#57544a"
+      yorha-header-text: "#d1cdb7"
+      yorha-header-line: "#b4af9a"
+      # Canon tooltip plates (consumed by yorha-inject.js TOOLTIP_CSS):
+      # dark mode = light plate, dark text.
+      yorha-tooltip-bg: "#b4af9a"
+      yorha-tooltip-text: "#57544a"
+      # v25: settings navigation (ha-config-navigation-list) hover tint
+      # + monochrome icon color (consumed by NAV_ITEM_CSS/NAV_LIST_CSS).
+      yorha-tint: "rgba(209, 205, 183, 0.12)"
+      yorha-nav-icon: "#d1cdb7"
+      # v32 B: selected item plate in picker/select menus (consumed by
+      # yorha-inject.js BUTTON_CSS): light sand tint on the stone card.
+      yorha-sel-bg: "rgba(209, 205, 183, 0.25)"
+      # v32 C: toast action button hover tint (consumed by TOAST_CSS):
+      # dark stone 15% on the light toast plate.
+      yorha-toast-btn-tint: "rgba(87, 84, 74, 0.15)"
+      # v31: input field canon (consumed by yorha-inject.js INPUT_CSS):
+      # stone fill, beige idle line, sand focus line, sand ink.
+      yorha-field-bg: "#57544a"
+      yorha-field-line: "#b4af9a"
+      yorha-field-line-focus: "#d1cdb7"
+      yorha-field-text: "#d1cdb7"
+      # v36/v47: field hover/focus fill (consumed by INPUT_CSS,
+      # PICKER_CSS and LIST_CSS v46): the quiet menu-item tint (same
+      # values as yorha-tint; was white overlay rgba(255,255,255,0.12)
+      # before v47).
+      yorha-field-hover: "rgba(209, 205, 183, 0.12)"
+      # v64: selection text color in inputs (consumed by INPUT_CSS
+      # ::selection): dark stone on the light selection plate.
+      yorha-sel-text: "#57544a"
+      # v66: ha-switch paints (consumed by yorha-inject.js SWITCH_CSS).
+      yorha-sw-on-track: "#b4af9a"
+      yorha-sw-on-thumb: "#57544a"
+      yorha-sw-off-track: "#57544a"
+      yorha-sw-off-thumb: "#a09d8b"
+      # v76/v79: radio paints (consumed by RADIO_CSS). v79: dark off
+      # ring went LIGHT beige - the stone ring was invisible on the
+      # dark plate (user, live page).
+      yorha-radio-on: "#b4af9a"
+      yorha-radio-dot: "#57544a"
+      yorha-radio-off: "#b4af9a"
+
+      card-mod-view-yaml: |
+        :host {
+          /* HA 2026.11 leaves hui-root display:inline: the background
+             COLOR paints but the background IMAGE (the grid) does not.
+             Pixel-probe fact: inline = 0% grid pixels, block = 37%. */
+          display: block;
+          scrollbar-width: thin;
+          scrollbar-color: #b4af9a transparent;
+          background-color: #4e4b42;
+          background-image:
+            linear-gradient(90deg, #57544a 1px, transparent 1px),
+            linear-gradient(180deg, #57544a 1px, transparent 1px);
+          background-size: 0.3rem 0.3rem;
+        }
+        /* Opaque view-background plate would cover the host grid */
+        hui-view-background { background: transparent !important; }
+        h1 {
+          font-family: "Benguiat YT", serif;
+          font-size: 48px;
+          font-weight: 400;
+          letter-spacing: 8px;
+          text-shadow: 7px 5px #00000030;
+        }
+        /* v21: no shadow on the dashboard title inside the header -
+           its 7px 5px drop fell below the header edge and read as a
+           dark strip under the header (size/color untouched) */
+        div.header h1, .header h1, .header .title {
+          text-shadow: none !important;
+        }
+
+      card-mod-root-yaml: |
+        :host {
+          scrollbar-width: thin;
+          scrollbar-color: #b4af9a transparent;
+        }
+
+      card-mod-sidebar-yaml: |
+        :host {
+          background-color: #4e4b42;
+          background-image:
+            linear-gradient(90deg, #57544a 1px, transparent 1px),
+            linear-gradient(180deg, #57544a 1px, transparent 1px);
+          background-size: 0.3rem 0.3rem;
+        }
+        .title, .title * {
+          font-family: "Benguiat YT", serif;
+          letter-spacing: 2px;
+          color: #d1cdb7;
+        }
+        /* Menu items. Every rule paints background AND content color
+           together. Dark rest state: no plate, light text on grid. */
+        .ha-menu-item, a.ha-menu-item, ha-menu-item, paper-item, ha-app-menu-item,
+        ha-list-item-button, .menu-item, a.menu-item {
+          position: relative;
+          border-radius: 0px !important;
+          /* v15: native overflow:clip cuts the traveling stripes at the
+             box edge; visible lets them paint over section neighbors. */
+          overflow: visible !important;
+          color: #d1cdb7;
+          background-image: linear-gradient(90deg, #b4af9a00 50%, #b4af9a00 50%, #b4af9a 50%, #b4af9a 100%);
+          background-size: 200%;
+          background-position: 0 0;
+          /* host rule wins specificity, force canonical timing */
+          transition: 0.2s linear !important;
+        }
+        /* Room for stripe travel of first and last items lives inside the
+           ha-list-nav scroller and is injected by yorha-inject.js v3. */
+        .ha-menu-item ha-svg-icon, a.ha-menu-item ha-svg-icon, ha-menu-item ha-svg-icon,
+        paper-item ha-svg-icon, ha-app-menu-item ha-svg-icon,
+        ha-list-item-button ha-svg-icon, .menu-item ha-svg-icon, a.menu-item ha-svg-icon {
+          color: inherit;
+          transition: color 0.1s linear;
+        }
+        .ha-menu-item .item-text, a.ha-menu-item .item-text, ha-menu-item .item-text,
+        paper-item .item-text, ha-app-menu-item .item-text,
+        ha-list-item-button .item-text, .menu-item .item-text, a.menu-item .item-text {
+          color: inherit;
+        }
+        /* Sidebar typography (v15): menu item text and the user chip name
+            use ONE computed face: Manrope 500 14px (item size). Probe
+            facts: native .item-text stayed Roboto 400 14px while the old
+            chip-only rule forced Manrope 500, so name and menu did not
+            match. */
+        .ha-menu-item .item-text, a.ha-menu-item .item-text, ha-menu-item .item-text,
+        paper-item .item-text, ha-app-menu-item .item-text,
+        ha-list-item-button .item-text, .menu-item .item-text, a.menu-item .item-text,
+        ha-list-item-button.user, ha-list-item-button.user .item-text {
+          font-family: "Manrope", sans-serif !important;
+          font-weight: 500 !important;
+          font-size: 14px !important;
+        }
+        /* Hover: gradient slide to light plate, dark text, above neighbors */
+        .ha-menu-item:hover, a.ha-menu-item:hover, ha-menu-item:hover,
+        paper-item:hover, ha-app-menu-item:hover,
+        ha-list-item-button:hover, .menu-item:hover, a.menu-item:hover {
+          background-position: -100% 0;
+          color: #57544a;
+          --primary-text-color: #57544a;
+          --sidebar-text-color: #57544a;
+          --sidebar-icon-color: #57544a;
+          /* v15: 3, see the light-mode comment. */
+          z-index: 3;
+        }
+        /* All items above the hovered one lift as one block */
+        .ha-menu-item:has(~ .ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        a.ha-menu-item:has(~ a.ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        ha-menu-item:has(~ ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        paper-item:has(~ paper-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        ha-app-menu-item:has(~ ha-app-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        ha-list-item-button:has(~ ha-list-item-button:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        .menu-item:has(~ .menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)),
+        a.menu-item:has(~ a.menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected)) {
+          transform: translateY(-6px);
+        }
+        /* All items below the hovered one sink as one block */
+        .ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ .ha-menu-item,
+        a.ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ a.ha-menu-item,
+        ha-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ ha-menu-item,
+        paper-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ paper-item,
+        ha-app-menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ ha-app-menu-item,
+        ha-list-item-button:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ ha-list-item-button,
+        .menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ .menu-item,
+        a.menu-item:hover:not(.selected):not(.active):not(.iron-selected):not(.yorha-auto-selected) ~ a.menu-item {
+          transform: translateY(6px);
+        }
+        /* Selected (dark): light plate, dark text, 4px dark edge mark */
+        .ha-menu-item.active, a.ha-menu-item.active, ha-menu-item.active,
+        paper-item.iron-selected, ha-app-menu-item.active,
+        ha-list-item-button.selected, .menu-item.selected, a.menu-item.selected,
+        ha-list-item-button[class*="selected"],
+        ha-list-item-button.yorha-auto-selected, .ha-menu-item.yorha-auto-selected,
+        a.ha-menu-item.yorha-auto-selected, ha-menu-item.yorha-auto-selected,
+        paper-item.yorha-auto-selected, ha-app-menu-item.yorha-auto-selected,
+        .menu-item.yorha-auto-selected, a.menu-item.yorha-auto-selected {
+          background-position: -100% 0;
+          color: #57544a;
+          --primary-text-color: #57544a;
+          --sidebar-text-color: #57544a;
+          --sidebar-icon-color: #57544a;
+          box-shadow: inset 4px 0 0 0 #57544a;
+          /* v15: match the hover layer. */
+          z-index: 3;
+        }
+        /* Canon stripes: zero height at rest, grow and shift on hover */
+        .ha-menu-item::before, a.ha-menu-item::before, ha-menu-item::before,
+        paper-item::before, ha-app-menu-item::before, ha-list-item-button::before,
+        .menu-item::before, a.menu-item::before,
+        .ha-menu-item::after, a.ha-menu-item::after, ha-menu-item::after,
+        paper-item::after, ha-app-menu-item::after, ha-list-item-button::after,
+        .menu-item::after, a.menu-item::after {
+          content: "";
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+          height: 0px;
+          background-color: #d1cdb7;
+          transform: translate(0px, 0px);
+          transition: 0.2s;
+          pointer-events: none;
+        }
+        .ha-menu-item::after, a.ha-menu-item::after, ha-menu-item::after,
+        paper-item::after, ha-app-menu-item::after,
+        ha-list-item-button::after, .menu-item::after, a.menu-item::after {
+          top: auto;
+          bottom: 0;
+        }
+        .ha-menu-item:hover::before, a.ha-menu-item:hover::before, ha-menu-item:hover::before,
+        paper-item:hover::before, ha-app-menu-item:hover::before,
+        ha-list-item-button:hover::before, .menu-item:hover::before, a.menu-item:hover::before {
+          height: 2px;
+          transform: translate(0px, -5px);
+        }
+        .ha-menu-item:hover::after, a.ha-menu-item:hover::after, ha-menu-item:hover::after,
+        paper-item:hover::after, ha-app-menu-item:hover::after,
+        ha-list-item-button:hover::after, .menu-item:hover::after, a.menu-item:hover::after {
+          height: 2px;
+          transform: translate(0px, 5px);
+        }
+        /* Active item collapses stripes back on hover (canon) */
+        .ha-menu-item.active:hover::before, a.ha-menu-item.active:hover::before,
+        ha-menu-item.active:hover::before, paper-item.iron-selected:hover::before,
+        ha-app-menu-item.active:hover::before,
+        ha-list-item-button.selected:hover::before, .menu-item.selected:hover::before,
+        a.menu-item.selected:hover::before, ha-list-item-button[class*="selected"]:hover::before,
+        ha-list-item-button.yorha-auto-selected:hover::before, .ha-menu-item.yorha-auto-selected:hover::before,
+        a.ha-menu-item.yorha-auto-selected:hover::before, ha-menu-item.yorha-auto-selected:hover::before,
+        paper-item.yorha-auto-selected:hover::before, ha-app-menu-item.yorha-auto-selected:hover::before,
+        .menu-item.yorha-auto-selected:hover::before, a.menu-item.yorha-auto-selected:hover::before,
+        .ha-menu-item.active:hover::after, a.ha-menu-item.active:hover::after,
+        ha-menu-item.active:hover::after, paper-item.iron-selected:hover::after,
+        ha-app-menu-item.active:hover::after,
+        ha-list-item-button.selected:hover::after, .menu-item.selected:hover::after,
+        a.menu-item.selected:hover::after, ha-list-item-button[class*="selected"]:hover::after,
+        ha-list-item-button.yorha-auto-selected:hover::after, .ha-menu-item.yorha-auto-selected:hover::after,
+        a.ha-menu-item.yorha-auto-selected:hover::after, ha-menu-item.yorha-auto-selected:hover::after,
+        paper-item.yorha-auto-selected:hover::after, ha-app-menu-item.yorha-auto-selected:hover::after,
+        .menu-item.yorha-auto-selected:hover::after, a.menu-item.yorha-auto-selected:hover::after {
+          height: 0px;
+          transform: translate(0px, 0px);
+        }
+        /* Footer: version text in Angelic Agrippa + glitch easter egg.
+           Canon glitch shadows: red and blue offset layers. */
+        .footer {
+          position: relative;
+        }
+        .footer .version {
+          font-family: "Angelic Agrippa", "Manrope", sans-serif;
+        }
+        .footer::before, .footer::after {
+          content: "YoRHa";
+          position: absolute;
+          right: 16px;
+          bottom: 12px;
+          font-family: "Angelic Agrippa", "Manrope", sans-serif;
+          font-size: 12px;
+          pointer-events: none;
+        }
+        .footer::before {
+          color: #cd664d;
+          text-shadow: 1px 0 #cd664d;
+          animation:nier-glitch-a 1.5s linear infinite;
+        }
+        .footer::after {
+          color: #4a6d8c;
+          text-shadow: -1px 0 #4a6d8c;
+          animation: nier-glitch-b 1.5s linear infinite;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .footer::before, .footer::after {
+            animation: none;
+          }
+          .ha-menu-item, a.ha-menu-item, ha-menu-item, paper-item, ha-app-menu-item,
+          ha-list-item-button, .menu-item, a.menu-item,
+          .ha-menu-item::before, a.ha-menu-item::before, ha-menu-item::before,
+          paper-item::before, ha-app-menu-item::before,
+          ha-list-item-button::before, .menu-item::before, a.menu-item::before,
+          .ha-menu-item::after, a.ha-menu-item::after, ha-menu-item::after,
+          paper-item::after, ha-app-menu-item::after,
+          ha-list-item-button::after, .menu-item::after, a.menu-item::after {
+            transition: none !important;
+          }
+        }
+        /* Hide footer decor when the sidebar is collapsed or narrow */
+        :host([narrow]) .footer::before, :host([narrow]) .footer::after,
+        :host(:not([expanded])) .footer::before, :host(:not([expanded])) .footer::after {
+          display: none;
+        }
+        @media (max-width: 900px) {
+          .footer::before, .footer::after {
+            display: none;
+          }
+        }
+        @keyframes nier-glitch-a {
+          0%, 100% { transform: translate(0px, 0px) skewX(0deg); }
+          20% { transform: translate(-0.3px, 0.3px) skewX(-0.3deg); }
+          40% { transform: translate(0.3px, -0.3px) skewX(0.3deg); }
+          60% { transform: translate(-0.3px, -0.3px) skewX(0deg); }
+          80% { transform: translate(0.3px, 0.3px) skewX(-0.3deg); }
+        }
+        @keyframes nier-glitch-b {
+          0%, 100% { transform: translate(0px, 0px) skewX(0deg); }
+          20% { transform: translate(0.3px, -0.3px) skewX(0.3deg); }
+          40% { transform: translate(-0.3px, 0.3px) skewX(-0.3deg); }
+          60% { transform: translate(0.3px, 0.3px) skewX(0deg); }
+          80% { transform: translate(-0.3px, -0.3px) skewX(0.3deg); }
+        }
+
+      card-mod-more-info-yaml: |
+        ha-dialog {
+          --ha-dialog-border-radius: 0px;
+          --ha-dialog-surface-background: #57544a;
+        }
+        ha-dialog .title {
+          font-family: "Benguiat YT", serif;
+          color: #d1cdb7;
+        }
+
+      card-mod-card: |
+        ha-card {
+          border: none;
+          border-radius: 0px;
+          box-shadow: none;
+          font-size: 1.2rem;
+        }
+        ha-card .card-header {
+          font-family: "Manrope", sans-serif;
+          font-weight: 700;
+          color: #b4af9a;
+          letter-spacing: 1px;
+        }
