@@ -68,4 +68,5 @@ HACS не раскладывает содержимое www/.
 
 - Manrope - SIL Open Font License
 - BreeSerif - SIL Open Font License
-- ITC Benguiat - коммерческий шрифт,  в репозиторий включен свободный аналог `BreeSerif` оригинальный шрифт можно приобрести на [paratype.ru](https://www.paratype.ru/catalog/font/pt/itc-benguiat) или найти в другом источнике и заменить файл `itc-benguiat-book-v2.ttf` в `/www/fonts`
+- AngelicAgrippa - SIL Open Font License
+- ITC Benguiat - коммерческий шрифт,  в репозиторий включен свободный аналог `BreeSerif` оригинальный шрифт можно приобрести на [paratype.ru](https://www.paratype.ru/catalog/font/pt/itc-benguiat) или найти в другом источнике и заменить файл `itc-benguiat-book-v2.ttf` в `/www/fonts`. Также вместо него отлично подойдёт `book-antiqua`.
