@@ -1,12 +1,12 @@
-# Nier: YoRHa Edition theme for Home Assistant 2026.11 + card-mod 4.2.1.
+# NieR: YoRHa Edition theme for Home Assistant 2026.11 + card-mod 4.2.1.
 # Canon: NieR Automata menu UI. Flat sand palette, 1px grid background,
 # no scanlines, no vignettes, no uppercase, radius 0, no card borders or
 # shadows. Red is reserved for errors. Fonts are registered and tagged by
 # /local/fonts-ha.js (Manrope, Benguiat YT, Angelic Agrippa).
 # Cheap rendering only: no backdrop-filter, no blur filters, no shadows.
 
-"Nier: YoRHa Edition":
-  card-mod-theme: "Nier: YoRHa Edition"
+"NieR: YoRHa Edition":
+  card-mod-theme: "NieR: YoRHa Edition"
 
   # Typography: Manrope base, buttons and navigation 18px/500.
   # Fallback pairs are unified: "Manrope", sans-serif / "Benguiat YT", serif.
