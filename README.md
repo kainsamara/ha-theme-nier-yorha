@@ -83,4 +83,7 @@ HACS не раскладывает содержимое www/.
 - Manrope - SIL Open Font License
 - BreeSerif - SIL Open Font License
 - AngelicAgrippa - SIL Open Font License
-- ITC Benguiat - коммерческий шрифт,  в репозиторий включен свободный аналог `BreeSerif` оригинальный шрифт можно приобрести на [paratype.ru](https://www.paratype.ru/catalog/font/pt/itc-benguiat) или найти в другом источнике и заменить файл `itc-benguiat-book-v2.ttf` в `/www/fonts`. Также вместо него отлично подойдёт `book-antiqua`.
+- Файл itc-benguiat-book-v2.ttf содержит шрифт Bree Serif (SIL OFL)
+  под именем, совместимым с темой. Если у вас есть лицензионный
+  ITC Benguiat - просто замените файл, сохранив имя; семейство
+  "Benguiat YT" подхватит его автоматически.
