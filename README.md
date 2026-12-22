@@ -47,7 +47,7 @@ frontend:
 
 ## Установка через маркетплейс HA
 
-[![Open your Home Assistant instance and add repository.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=ha-theme-nier-yorha&category=theme)
+[![Open your Home Assistant instance and add repository.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=kainsamara%2Fha-theme-nier-yorha&category=theme)
 
 Найдите "Nier YoRHa" в Marketplace и нажмите Install.
 
