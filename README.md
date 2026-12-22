@@ -4,6 +4,10 @@
 ![Скриншот светлой темы](docs/light.jpg)
 ![Скриншот тёмной темы](docs/dark.jpg)
 
+Примечание: для попадания в каталог маркетплейса обязательны реальные
+скриншоты обоих режимов (сейчас плейсхолдеры - вставьте свои файлы
+`docs/light.jpg` и `docs/dark.jpg`).
+
 Тема оформления в каноне NieR Automata: песочная палитра, фоновая сетка,
 квадратные формы (радиус 0 везде), канонические кнопки с hover-полосами,
 тихие строки списков, инверсные вкладки, свичи и радиокнопки. Поддержка
@@ -26,7 +30,7 @@
 
 ## Установка (ручная)
 
-1. Скопируйте `themesсnier_yorha.yaml` в `<config>/themes/`
+1. Скопируйте `themes/nier_yorha.yaml` в `<config>/themes/`
 2. Скопируйте содержимое `www/` (включая папку `fonts`) в `<config>/www/`
 3. Добавьте в `configuration.yaml`:
 
@@ -40,6 +44,16 @@ frontend:
 
 4. Перезагрузите Home Assistant
 5. Профиль -> Тема -> "Nier: YoRHa Edition"
+
+## Установка через маркетплейс HA
+
+[![Open your Home Assistant instance and add repository.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=ha-theme-nier-yorha&category=theme)
+
+Найдите "Nier YoRHa" в Marketplace и нажмите Install.
+
+ВАЖНО: маркетплейс устанавливает только файл темы. Для полного
+оформления (кнопки, сетка, шрифты) обязательны шаги 2-3 из ручной
+установки - скопировать `www/` и добавить `extra_module_url`.
 
 ## Установка через HACS
 
