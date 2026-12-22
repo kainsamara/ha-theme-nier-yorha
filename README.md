@@ -26,7 +26,7 @@
 
 ## Установка (ручная)
 
-1. Скопируйте `themes/nier_yorha.yaml` в `<config>/themes/`
+1. Скопируйте `themesсnier_yorha.yaml` в `<config>/themes/`
 2. Скопируйте содержимое `www/` (включая папку `fonts`) в `<config>/www/`
 3. Добавьте в `configuration.yaml`:
 
@@ -67,5 +67,5 @@ HACS не раскладывает содержимое www/.
 ## Лицензии шрифтов
 
 - Manrope - SIL Open Font License
-- ВНИМАНИЕ: ITC Benguiat - коммерческий шрифт, включен в репозиторий
-  для личного использования. Для поддержки его автора - Владимира Ефимова можно приобрести шрифт на [paratype.ru](https://www.paratype.ru/catalog/font/pt/itc-benguiat)
+- BreeSerif - SIL Open Font License
+- ITC Benguiat - коммерческий шрифт,  в репозиторий включен свободный аналог `BreeSerif` оригинальный шрифт можно приобрести на [paratype.ru](https://www.paratype.ru/catalog/font/pt/itc-benguiat) или найти в другом источнике и заменить файл `itc-benguiat-book-v2.ttf` в `/www/fonts`
